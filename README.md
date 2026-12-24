@@ -19,6 +19,8 @@
 I'm a **final-year Network & Information Security engineering student** working where **security engineering meets education**.
 I take the hardest modules of my curriculum — cloud security, ethical hacking, digital forensics, ISO 27001 — and rebuild them as **free, interactive exam-preparation platforms**: clear courses, visual diagrams, a quiz after every chapter, timed mock exams and fully corrected answers.
 
+My latest project is **[Ness El Khir](https://tnsolidaire-web.vercel.app)** (ناس الخير, "good people"): a free platform that connects people in Tunisia who need help with people who can give it. Every request is reviewed by a human before it goes public.
+
 > *A good explanation beats a hundred slides. If one of my platforms saved you hours before an exam, it did its job.*
 
 <img src="assets/divider.svg" width="100%" alt="">
@@ -51,7 +53,7 @@ I take the hardest modules of my curriculum — cloud security, ethical hacking,
 
 <div align="center">
 
-`clear course` · `visual diagrams` · `quiz after each chapter` · `timed mock exams` · `corrected answers` · `Ctrl+K search` · `who is online` · `@esprit.tn account sign-in` · `3D sidebar` · `mobile-ready` · `free` · `hosted on Vercel`
+`clear course` · `visual diagrams` · `quiz after each chapter` · `timed mock exams` · `corrected answers` · `Ctrl+K search` · `who is online` · `email-verified sign-in` · `3D sidebar` · `mobile-ready` · `free` · `hosted on Vercel`
 
 </div>
 
@@ -60,12 +62,14 @@ I take the hardest modules of my curriculum — cloud security, ethical hacking,
 ### `> ls ./projects --security`
 
 <p align="center">
+<a href="https://tnsolidaire-web.vercel.app"><img src="assets/proj-nesselkhir.svg" width="49%" alt="Ness El Khir"></a>
+<img src="assets/proj-devsecops.svg" width="49%" alt="DevSecOps Pipeline">
 <a href="https://banking-cti.vercel.app"><img src="assets/proj-banking-cti.svg" width="49%" alt="Banking CTI"></a>
 <img src="assets/proj-sigashield.svg" width="49%" alt="SigaShield">
 <img src="assets/proj-sigaredteam.svg" width="49%" alt="SigaRedTeam">
 <a href="https://github.com/EssidYassine/PersoDash/releases/latest"><img src="assets/proj-persodash.svg" width="49%" alt="PersoDash"></a>
 <a href="https://github.com/EssidYassine/BingoTrap"><img src="assets/proj-bingotrap.svg" width="49%" alt="BingoTrap"></a>
-<a href="https://forum-qr.vercel.app"><img src="assets/proj-forumqr.svg" width="49%" alt="Forum QR"></a>
+<img src="assets/proj-forumqr.svg" width="49%" alt="Forum QR">
 </p>
 
 ### `> ls ./projects --engineering`

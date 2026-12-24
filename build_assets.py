@@ -124,12 +124,14 @@ for key, icon, title, sub, line, c1, c2 in minis:
 # ---------- 2c. project cards ----------
 # (key, icon, title, one-line pitch, detail line, tags, status, c1, c2)
 projects = [
+    ("nesselkhir", "♥", "Ness El Khir", "Free solidarity platform for Tunisia", "Human moderation · 3D map · private chat · Arabic + French", ["Next.js", "FastAPI", "DevSecOps"], "LIVE", "#e11d48", "#2563eb"),
+    ("devsecops", "∞", "DevSecOps Pipeline", "Security built into every push · 18 Jenkins stages", "STRIDE · Vault · Semgrep · Trivy · ZAP · DefectDojo", ["Jenkins", "SAST / DAST", "Spring Boot"], "PRIVATE", "#0284c7", "#22c55e"),
     ("banking-cti", "◉", "Banking CTI", "Cyber Threat Intelligence for the banking sector", "Collection · correlation · analysis on a simulated SOC", ["CTI", "SOC", "Threat intel"], "LIVE", "#0891b2", "#6366f1"),
     ("sigashield", "⛨", "SigaShield", "DevSecOps security platform for SIGA", "Secure pipeline · automated scanning · hardening", ["DevSecOps", "CI/CD", "AppSec"], "PRIVATE", "#16a34a", "#22d3ee"),
     ("sigaredteam", "⚔", "SigaRedTeam", "Autonomous offensive security platform", "Recon · DAST · pentest · purple-team with SigaShield", ["Red Team", "DAST", "Purple Team"], "PRIVATE", "#dc2626", "#f97316"),
     ("persodash", "✉", "PersoDash", "Your Gmail inbox on the desktop", "Built-in phishing detector · free for Windows 10/11", ["Phishing", "Desktop", "Email"], "RELEASE", "#7c3aed", "#ec4899"),
     ("bingotrap", "⌖", "BingoTrap", "Honeypot to lure and study attackers", "Captures attacker behaviour for analysis", ["Honeypot", "Deception", "Blue Team"], "OPEN SOURCE", "#b45309", "#facc15"),
-    ("forumqr", "▦", "Forum QR", "Check-in platform · National Cybersecurity Forum 2026", "3D Blender onboarding · 4 profiles · Sheets + Excel · exit validation", ["Vercel", "Google Sheets", "3D"], "LIVE", "#0d9488", "#22d3ee"),
+    ("forumqr", "▦", "Forum QR", "Check-in platform · National Cybersecurity Forum 2026", "3D Blender onboarding · 4 profiles · Sheets + Excel · exit validation", ["Vercel", "Google Sheets", "3D"], "PRIVATE", "#0d9488", "#22d3ee"),
     ("eventus", "✶", "Eventus", "Event management platform (Symfony 6.4)", "QR booking · Stripe payments · AI chatbot · statistics", ["Symfony", "Stripe", "AI chatbot"], "OPEN SOURCE", "#4f46e5", "#a855f7"),
     ("eventqt", "◫", "EventPlanner Qt", "Desktop event manager in C++/Qt", "SQL · SMTP e-mails · Arduino IoT · Qt Charts · PDF", ["C++", "Qt", "IoT"], "OPEN SOURCE", "#2563eb", "#06b6d4"),
     ("mean", "◎", "MEAN Apps", "School &amp; Sport management platforms", "MongoDB · Express · Angular · Node · JWT · role dashboards", ["MEAN", "Angular", "JWT"], "OPEN SOURCE", "#16a34a", "#84cc16"),
